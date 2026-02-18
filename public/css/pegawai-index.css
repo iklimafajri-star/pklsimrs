@@ -1,0 +1,103 @@
+/* ===== RESET ===== */
+* {
+    box-sizing: border-box;
+}
+
+/* ===== PAGE ===== */
+body {
+    font-family: Arial;
+    background: #f6f1eb;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    color: #800000;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-blue {
+    background: #007bff;
+    color: white;
+}
+
+/* ===== TABLE WRAPPER ===== */
+.table-box.pegawai-table-box {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    overflow-x: auto;
+}
+
+/* ===== TABLE (FORCED + STYLED) ===== */
+.table-box .pegawai-table {
+    border-collapse: collapse !important;
+    font-size: 12px;
+    width: max-content !important;   /* ikut isi */
+    min-width: 100% !important;      /* full box */
+    table-layout: auto !important;   /* kolom fleksibel */
+}
+
+/* ===== HEADER ===== */
+.table-box .pegawai-table th {
+    border: 1px solid #ddd !important;
+    padding: 6px 8px !important;
+    background: #800000 !important;
+    color: white !important;
+    text-align: center !important;
+    vertical-align: middle !important;
+
+    white-space: normal !important;  /* boleh turun baris */
+    word-break: break-word !important;
+    min-width: max-content !important;
+}
+
+/* ===== CELL ===== */
+.table-box .pegawai-table td {
+    border: 1px solid #ddd !important;
+    padding: 6px 8px !important;
+    text-align: center !important;
+    vertical-align: middle !important;
+
+    white-space: nowrap !important;  /* isi satu baris */
+    min-width: max-content !important;
+}
+
+/* ===== ROW ===== */
+.table-box .pegawai-table tr:nth-child(even) {
+    background: #fafafa;
+}
+
+/* ===== FORM ===== */
+.top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+input {
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+img {
+    border-radius: 4px;
+}

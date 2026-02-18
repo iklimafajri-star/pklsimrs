@@ -2,160 +2,9 @@
 <html>
 <head>
     <title>Daftar Pasien</title>
-    <style>
-        body{
-            font-family:Arial;
-            background:#f6f1eb;
-            padding:20px;
-        }
+       <link rel="stylesheet" href="{{ asset('css/pasien-index.css') }}">
+        <script src="{{ asset('js/pasien-index.js') }}"></script>
 
-        .container{
-            max-width:1300px;
-            margin:auto;
-        }
-
-        h2{
-            text-align:center;
-            color:#800000;
-            margin-bottom:20px;
-        }
-
-        .success{
-            color:green;
-            text-align:center;
-            margin-bottom:10px;
-            font-weight:bold;
-        }
-
-        .top-bar{
-            display:flex;
-            justify-content:space-between;
-            align-items:center;
-            margin-bottom:15px;
-            flex-wrap:wrap;
-            gap:10px;
-        }
-
-        .btn{
-            padding:6px 12px;
-            border-radius:5px;
-            text-decoration:none;
-            font-size:13px;
-            font-weight:bold;
-            border:none;
-            cursor:pointer;
-            display:inline-block;
-            text-align:center;
-        }
-
-        .btn-primary{
-            background:#007bff;
-            color:white;
-        }
-
-        .btn-edit{
-            background:#007bff;
-            color:white;
-            min-width:60px;
-        }
-
-        .btn-danger{
-            background:#800000;
-            color:white;
-            min-width:60px;
-        }
-
-        .btn:hover{
-            opacity:0.85;
-        }
-
-        .search-box{
-            display:flex;
-            align-items:center;
-            gap:5px;
-        }
-
-        .search-box input{
-            padding:6px 10px;
-            border-radius:5px;
-            border:1px solid #ccc;
-            font-size:13px;
-            width:220px;
-        }
-
-        .table-wrapper{
-            overflow-x:auto;
-            background:white;
-            padding:10px;
-            border-radius:8px;
-            box-shadow:0 2px 8px rgba(0,0,0,0.05);
-        }
-
-        table{
-            width:100%;
-            border-collapse:collapse;
-            font-size:12px;
-            min-width:1800px; 
-        }
-
-        th, td{
-            border:1px solid #ddd;
-            padding:6px;
-            text-align:left;
-            vertical-align:top;
-            white-space:nowrap;
-        }
-
-        th{
-            background-color:#800000;
-            color:white;
-            text-align:center;
-        }
-
-        tr:nth-child(even){
-            background:#fafafa;
-        }
-
-        .aksi{
-            display:flex;
-            flex-direction:column;
-            gap:5px;
-            align-items:center;
-        }
-
-        .modal {
-            display: none;
-            position: fixed;
-            z-index: 9999;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0,0,0,0.5);
-            justify-content: center;
-            align-items: center;
-        }
-
-        .modal-content {
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            text-align: center;
-            width: 300px;
-        }
-
-        .modal-content h3 {
-            margin-bottom: 15px;
-        }
-
-        .modal-buttons {
-            display: flex;
-            justify-content: space-between;
-            gap: 10px;
-        }
-
-
-    </style>
 </head>
 <body>
 
@@ -170,14 +19,13 @@
 <div class="top-bar">
 
     <!-- Tombol Tambah -->
-    <a href="{{ route('pasien.create') }}" class="btn btn-primary">
-        + Tambah Pasien
+    <a href="{{ route('pasien.create') }}" class="btn btn-primary"> Tambah Pasien
     </a>
 
     <!-- Search -->
     <form method="GET" action="{{ route('pasien.index') }}" class="search-box">
         <input type="text" name="search"
-               placeholder="🔍 Cari Nama / No RM"
+               placeholder=" Cari Nama / No RM"
                value="{{ request('search') }}">
         <button type="submit" class="btn btn-primary">Cari</button>
     </form>

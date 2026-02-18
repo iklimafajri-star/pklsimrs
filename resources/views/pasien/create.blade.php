@@ -2,23 +2,8 @@
 <html>
 <head>
     <title>Tambah Pasien</title>
-    <style>
-        body{font-family:Arial;background:#f6f1eb;padding:20px}
-        form{background:#fffaf3;width:900px;margin:auto;padding:20px;border-radius:8px}
-        h2{text-align:center;color:#800000}
-        h3{color:#800000;margin-top:0}
-        label{font-weight:bold}
-        input,select,textarea{
-            width:100%;padding:6px;margin:5px 0 12px;
-            border:1px solid #ccc;border-radius:4px
-        }
-        button{background:#800000;color:white;padding:8px 18px;border:none;border-radius:5px}
-        .back{background:#007bff;padding:8px 18px;color:white;text-decoration:none;border-radius:5px}
-        .section{
-            background:#fdf4ef;padding:15px;margin-bottom:15px;
-            border-radius:6px;border-left:5px solid #800000
-        }
-    </style>
+    <link rel="stylesheet" href="{{ asset('css/pasien-form.css') }}">
+
 </head>
 
 <body>
